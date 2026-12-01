@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Timetable</title>
+</head>
+<body>
+
+    <h2>College Timetable Viewer</h2>
+
+    <label>Select Day:</label>
+
+    <select id="day">
+        <option>Monday</option>
+        <option>Tuesday</option>
+        <option>Wednesday</option>
+        <option>Thursday</option>
+        <option>Friday</option>
+        <option>Saturday</option>
+        <option>Sunday</option>
+    </select>
+
+    <p id="message"></p>
+
+    <table border="1" cellpadding="10">
+        <thead>
+            <tr>
+                <th>Subject</th>
+                <th>Faculty</th>
+                <th>Time</th>
+            </tr>
+        </thead>
+
+        <tbody id="schedule"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

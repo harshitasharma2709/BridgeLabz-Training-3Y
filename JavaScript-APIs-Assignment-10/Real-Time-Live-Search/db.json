@@ -1,0 +1,9 @@
+{
+  "products": [
+    {"id": 1, "name": "Wireless Headphones", "price": 1499, "image": "https://picsum.photos/seed/headphones/160/120"},
+    {"id": 2, "name": "Smart Watch", "price": 2299, "image": "https://picsum.photos/seed/watch/160/120"},
+    {"id": 3, "name": "Laptop Backpack", "price": 899, "image": "https://picsum.photos/seed/backpack/160/120"},
+    {"id": 4, "name": "Bluetooth Speaker", "price": 1199, "image": "https://picsum.photos/seed/speaker/160/120"},
+    {"id": 5, "name": "USB Keyboard", "price": 699, "image": "https://picsum.photos/seed/keyboard/160/120"}
+  ]
+}
