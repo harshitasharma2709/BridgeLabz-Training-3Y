@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multi jQuery Widgets</title>
+    <style>
+        .widget {
+            border: 1px solid gray;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        .active {
+            background-color: lightyellow;
+        }
+
+        #modal {
+            display: none;
+            background-color: lightblue;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header><h2>Multi-jQuery Dashboard</h2></header>
+
+<main>
+
+    <section id="carousel">
+        <h3>Carousel</h3>
+        <p id="slide">Slide 1</p>
+        <button id="next">Next Slide</button>
+    </section>
+
+    <section id="widgets">
+        <article class="widget">Dashboard Widget 1</article>
+        <article class="widget">Dashboard Widget 2</article>
+        <article class="widget">Dashboard Widget 3</article>
+    </section>
+
+    <button id="openModal">Show Notification</button>
+
+    <section id="modal">
+        <h3>Notification</h3>
+        <p>You have a new notification!</p>
+        <button id="closeModal">Close</button>
+    </section>
+
+</main>
+
+<!-- First jQuery version -->
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+<script>
+    var jq1 = jQuery.noConflict();
+</script>
+
+<!-- Second jQuery version -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

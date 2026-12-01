@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Team Directory</title>
+    <style>
+        .department {
+            border: 1px solid gray;
+            padding: 15px;
+            margin: 10px;
+        }
+        .employee {
+            padding: 8px;
+            margin: 5px;
+        }
+        .highlight {
+            background-color: lightyellow;
+        }
+        .contact {
+            display: none;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+<header><h2>Team Members Directory</h2></header>
+
+<main>
+
+    <button id="random">Select Random Employee</button>
+    <button id="collapse">Collapse / Expand Team</button>
+
+    <section id="team">
+
+        <section class="department">
+            <h3>Development Department</h3>
+
+            <div class="employee manager">
+                Manager: Rahul
+                <p class="contact">Email: rahul@example.com</p>
+            </div>
+
+            <div class="employee">
+                Employee: Aman
+                <p class="contact">Email: aman@example.com</p>
+            </div>
+
+            <div class="employee">
+                Employee: Neha
+                <p class="contact">Email: neha@example.com</p>
+            </div>
+        </section>
+
+        <section class="department">
+            <h3>Testing Department</h3>
+
+            <div class="employee manager">
+                Manager: Priya
+                <p class="contact">Email: priya@example.com</p>
+            </div>
+
+            <div class="employee">
+                Employee: Karan
+                <p class="contact">Email: karan@example.com</p>
+            </div>
+
+            <div class="employee">
+                Employee: Simran
+                <p class="contact">Email: simran@example.com</p>
+            </div>
+        </section>
+
+    </section>
+
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

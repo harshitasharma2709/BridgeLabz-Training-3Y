@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dynamic Blog Posts</title>
+    <style>
+        .post {
+            border: 1px solid gray;
+            padding: 12px;
+            margin: 10px;
+        }
+        .highlight {
+            background-color: lightyellow;
+        }
+    </style>
+</head>
+<body>
+
+<header><h2>Blog Admin Panel</h2></header>
+
+<main>
+
+    <input type="text" id="postTitle" placeholder="Enter post title">
+
+    <button id="add">Add New Post</button>
+    <button id="featured">Prepend Featured Post</button>
+    <button id="remove">Remove Last Post</button>
+    <button id="tag">Add Tag</button>
+    <button id="highlight">Highlight Keywords</button>
+
+    <section id="posts">
+
+        <article class="post">JavaScript is an important programming language.</article>
+        <article class="post">HTML is used to build web pages.</article>
+        <article class="post">CSS makes websites beautiful.</article>
+        <article class="post">jQuery simplifies JavaScript.</article>
+        <article class="post">AJAX loads data asynchronously.</article>
+
+    </section>
+
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Courses</title>
+    <style>
+        .highlight {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+
+<header><h2>Online Learning Courses</h2></header>
+
+<main>
+
+    <input type="text" id="search" placeholder="Search courses">
+
+    <button id="clear">Clear Search</button>
+
+    <p>Matched Courses: <span id="count">5</span></p>
+
+    <section id="courses">
+        <article class="course">HTML and CSS</article>
+        <article class="course">JavaScript Basics</article>
+        <article class="course">Python Programming</article>
+        <article class="course">Java Development</article>
+        <article class="course">Data Science</article>
+    </section>
+
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

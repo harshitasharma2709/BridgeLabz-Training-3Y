@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Highlight</title>
+    <style>
+        .product {
+            border: 1px solid gray;
+            padding: 15px;
+            margin: 10px;
+            width: 220px;
+        }
+        .highlight {
+            background-color: lightyellow;
+        }
+        .selected {
+            color: red;
+            font-weight: bold;
+        }
+        .discount {
+            border: 2px solid green;
+        }
+        .details {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header><h2>Our Products</h2></header>
+
+    <main>
+        <section id="products">
+
+            <article class="product" data-stock="yes" data-discount="20">
+                <h3>Mobile Phone</h3>
+                <p>Price: ₹15000</p>
+                <button class="favorite">♡ Favorite</button>
+                <p class="details">RAM: 8GB, Storage: 128GB</p>
+            </article>
+
+            <article class="product" data-stock="no" data-discount="0">
+                <h3>Laptop</h3>
+                <p>Price: ₹55000</p>
+                <button class="favorite">♡ Favorite</button>
+                <p class="details">RAM: 16GB, SSD: 512GB</p>
+            </article>
+
+            <article class="product" data-stock="yes" data-discount="10">
+                <h3>Headphones</h3>
+                <p>Price: ₹2000</p>
+                <button class="favorite">♡ Favorite</button>
+                <p class="details">Wireless Bluetooth</p>
+            </article>
+
+            <article class="product" data-stock="yes" data-discount="0">
+                <h3>Keyboard</h3>
+                <p>Price: ₹1200</p>
+                <button class="favorite">♡ Favorite</button>
+                <p class="details">Mechanical Keyboard</p>
+            </article>
+
+            <article class="product" data-stock="yes" data-discount="15">
+                <h3>Smart Watch</h3>
+                <p>Price: ₹3000</p>
+                <button class="favorite">♡ Favorite</button>
+                <p class="details">Fitness Tracking</p>
+            </article>
+
+        </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
