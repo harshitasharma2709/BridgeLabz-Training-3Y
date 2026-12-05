@@ -1,0 +1,25 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Rahul Sharma",
+      "section": "A",
+      "marks": 85,
+      "grade": "A"
+    },
+    {
+      "id": "2",
+      "name": "Priya Singh",
+      "section": "B",
+      "marks": 92,
+      "grade": "A+"
+    },
+    {
+      "name": "Pritti sharma",
+      "section": "AA",
+      "marks": 89,
+      "grade": "A+",
+      "id": "wWkElUa"
+    }
+  ]
+}
